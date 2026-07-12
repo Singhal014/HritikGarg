@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { Download, Mail, Linkedin, Instagram } from 'lucide-react';
+import { Mail, Linkedin, Instagram } from 'lucide-react';
 
 export default function NextChapter() {
   const { t } = useTranslation();
@@ -36,12 +36,11 @@ export default function NextChapter() {
                   Every destination gathered meaning, every challenge shaped clarity. The journey is not a portfolio; it is an emotion carried into the next horizon.
                 </p>
               </div>
-              <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4">
+              <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
                 {[
-                  { label: 'LinkedIn', icon: Linkedin, href: '#' },
-                  { label: 'Instagram', icon: Instagram, href: '#' },
-                  { label: 'Email', icon: Mail, href: 'mailto:hritik@example.com' },
-                  { label: 'Resume', icon: Download, href: '#' }
+                  { label: 'LinkedIn', icon: Linkedin, href: 'https://www.linkedin.com/in/hritik-garg-b06214192?utm_source=share_via&utm_content=profile&utm_medium=member_ios' },
+                  { label: 'Instagram', icon: Instagram, href: 'https://www.instagram.com/hritik_agarwal__?utm_source=qr' },
+                  { label: 'Email', icon: Mail, href: 'mailto:Hritikgarg@imthyderabad.edu.in' }
                 ].map((item) => (
                   <a
                     key={item.label}
