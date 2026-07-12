@@ -24,7 +24,7 @@ const destinations = [
     title: 'NEOMA Business School',
     story: 'France became the classroom for global perspective, collaboration and creative leadership.',
     lesson: 'Growth emerges from crossing borders.',
-    date: '2025',
+    date: '2026',
     photo: '/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg'
   },
   {
@@ -35,7 +35,7 @@ const destinations = [
     title: 'Barcelona',
     story: 'Barcelona taught me to see stories in light, architecture and rhythm.',
     lesson: 'Design reveals meaning in every moment.',
-    date: '2024',
+    date: '2026',
     photo: '/WhatsApp Image 2026-07-11 at 11.02.29 PM (1).jpeg'
   },
   {
@@ -46,7 +46,7 @@ const destinations = [
     title: 'Swiss Alps',
     story: 'The mountains became a quiet teacher in perspective, pace and presence.',
     lesson: 'Clarity arrives at altitude.',
-    date: '2025',
+    date: '2026',
     photo: '/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg'
   }
 ];
