@@ -14,7 +14,7 @@ const destinations = [
     story: 'A lifetime of ambition started in India, where every lesson became a compass for what came next.',
     lesson: 'Rooted in identity, driven by vision.',
     date: 'Ongoing',
-    photo: '/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
+    photo: '/images/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
   },
   {
     label: 'France',
@@ -25,7 +25,7 @@ const destinations = [
     story: 'France became the classroom for global perspective, collaboration and creative leadership.',
     lesson: 'Growth emerges from crossing borders.',
     date: '2026',
-    photo: '/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg'
+    photo: '/images/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg'
   },
   {
     label: 'Spain',
@@ -36,7 +36,7 @@ const destinations = [
     story: 'Barcelona taught me to see stories in light, architecture and rhythm.',
     lesson: 'Design reveals meaning in every moment.',
     date: '2026',
-    photo: '/WhatsApp Image 2026-07-11 at 11.02.29 PM (1).jpeg'
+    photo: '/images/WhatsApp Image 2026-07-11 at 11.02.29 PM (1).jpeg'
   },
   {
     label: 'Switzerland',
@@ -47,7 +47,7 @@ const destinations = [
     story: 'The mountains became a quiet teacher in perspective, pace and presence.',
     lesson: 'Clarity arrives at altitude.',
     date: '2026',
-    photo: '/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg'
+    photo: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg'
   }
 ];
 

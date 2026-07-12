@@ -2,16 +2,16 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 
 const imageMap = {
-  beginning: '/WhatsApp Image 2026-07-12 at 2.26.54 AM.jpeg',
-  school: '/WhatsApp Image 2026-07-11 at 11.02.29 PM.jpeg',
-  leadership: '/WhatsApp Image 2026-07-11 at 11.02.30 PM.jpeg',
-  college: '/WhatsApp Image 2026-07-11 at 11.02.31 PM.jpeg',
-  imt: '/WhatsApp Image 2026-07-11 at 11.08.10 PM.jpeg',
-  internships: '/WhatsApp Image 2026-07-11 at 11.04.13 PM.jpeg',
-  international: '/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg',
-  neoma: '/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg',
-  marketing: '/WhatsApp Image 2026-07-11 at 11.10.31 PM.jpeg',
-  professional: '/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
+  beginning: '/images/WhatsApp Image 2026-07-12 at 2.26.54 AM.jpeg',
+  school: '/images/WhatsApp Image 2026-07-11 at 11.02.29 PM.jpeg',
+  leadership: '/images/WhatsApp Image 2026-07-11 at 11.02.30 PM.jpeg',
+  college: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM.jpeg',
+  imt: '/images/WhatsApp Image 2026-07-11 at 11.08.10 PM.jpeg',
+  internships: '/images/WhatsApp Image 2026-07-11 at 11.04.13 PM.jpeg',
+  international: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg',
+  neoma: '/images/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg',
+  marketing: '/images/WhatsApp Image 2026-07-11 at 11.10.31 PM.jpeg',
+  professional: '/images/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
 };
 
 export default function Journey() {

@@ -5,7 +5,7 @@ import { ArrowDown, MapPin } from 'lucide-react';
 import InteractiveGlobe from '../components/InteractiveGlobe.jsx';
 
 const heroImages = {
-  world: '/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
+  world: '/images/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
 };
 
 export default function Home() {
