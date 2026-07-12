@@ -2,11 +2,11 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 
 const locations = {
-  mediterranean: '/WhatsApp Image 2026-07-11 at 11.02.29 PM (1).jpeg',
-  paris: '/WhatsApp Image 2026-07-12 at 2.26.54 AM.jpeg',
-  neoma: '/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg',
-  snow: '/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg',
-  aurora: '/WhatsApp Image 2026-07-11 at 11.02.31 PM.jpeg'
+  mediterranean: '/images/WhatsApp Image 2026-07-11 at 11.02.29 PM (1).jpeg',
+  paris: '/images/WhatsApp Image 2026-07-12 at 2.26.54 AM.jpeg',
+  neoma: '/images/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg',
+  snow: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg',
+  aurora: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM.jpeg'
 };
 
 export default function Beyond() {
