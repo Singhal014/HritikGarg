@@ -2,13 +2,13 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 
 const imageMap = {
-  beginning: '/images/WhatsApp Image 2026-07-12 at 2.26.54 AM.jpeg',
-  school: '/images/WhatsApp Image 2026-07-11 at 11.02.29 PM.jpeg',
+  beginning: '/images/WhatsApp Image 2026-07-11 at 11.02.29 PM (1).jpeg',
+  school: '/images/WhatsApp Image 2026-07-11 at 11.04.13 PM.jpeg',
   leadership: '/images/WhatsApp Image 2026-07-11 at 11.02.30 PM.jpeg',
-  college: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM.jpeg',
+  college: '/images/WhatsApp Image 2026-07-11 at 11.02.30 PM (1).jpeg',
   imt: '/images/WhatsApp Image 2026-07-11 at 11.08.10 PM.jpeg',
   internships: '/images/WhatsApp Image 2026-07-11 at 11.04.13 PM.jpeg',
-  international: '/images/WhatsApp Image 2026-07-11 at 11.02.31 PM (1).jpeg',
+  international: '/images/WhatsApp Image 2026-07-11 at 11.02.29 PM.jpeg',
   neoma: '/images/WhatsApp Image 2026-07-11 at 11.11.08 PM.jpeg',
   marketing: '/images/WhatsApp Image 2026-07-11 at 11.10.31 PM.jpeg',
   professional: '/images/WhatsApp Image 2026-07-11 at 11.07.33 PM.jpeg'
